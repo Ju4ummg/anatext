@@ -1,0 +1,44 @@
+cabal-version:      3.16
+name:               anatext
+version:            0.1.0.0
+synopsis:           Analisador de Textos e Frequência de Palavras (Programação Funcional)
+description:
+    Aplicação desenvolvida em Haskell para análise léxica e estatística de frequência
+    de palavras, demonstrando conceitos de programação funcional pura.
+license:            NONE
+author:             João Pedro Moraes Guedes
+maintainer:         joaopedromoraesguedes@gmail.com
+build-type:         Simple
+extra-doc-files:    CHANGELOG.md, README.md
+
+common warnings
+    ghc-options: -Wall -Wcompat -Widentities -Wincomplete-record-updates -Wincomplete-uni-patterns -Wpartial-fields -Wredundant-constraints
+
+library
+    import:           warnings
+    exposed-modules:  Stopwords
+                    , TextAnalyzer
+    build-depends:    base ^>=4.20.2.0
+                    , containers ^>=0.7
+    hs-source-dirs:   src
+    default-language: Haskell2010
+
+executable anatext
+    import:           warnings
+    main-is:          Main.hs
+    build-depends:    base ^>=4.20.2.0
+                    , anatext
+                    , containers ^>=0.7
+                    , directory ^>=1.3.8.5
+    hs-source-dirs:   app
+    default-language: Haskell2010
+
+test-suite anatext-test
+    import:           warnings
+    type:             exitcode-stdio-1.0
+    main-is:          Main.hs
+    build-depends:    base ^>=4.20.2.0
+                    , anatext
+                    , containers ^>=0.7
+    hs-source-dirs:   test
+    default-language: Haskell2010

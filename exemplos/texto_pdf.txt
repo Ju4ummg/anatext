@@ -1,0 +1,1 @@
+Programação funcional utiliza funções. Funções podem ser combinadas e funções podem ser reutilizadas.

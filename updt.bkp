@@ -1,0 +1,3 @@
+[ Warn  ] New cabal version available. If you want to install this latest version, run 'ghcup install cabal 3.18.2.0-r0
+[ ...   ] New ghc version available. If you want to install this latest version, run 'ghcup install ghc 9.14.1-r0
+[ ...   ] New hls version available. If you want to install this latest version, run 'ghcup install hls 2.15.0.0-r0

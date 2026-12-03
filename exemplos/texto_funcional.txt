@@ -1,0 +1,4 @@
+A programação funcional trata a computação como a avaliação de funções matemáticas puras e evita mudanças de estado e dados mutáveis.
+Em linguagens funcionais como Haskell, funções são cidadãs de primeira classe: funções podem ser passadas como argumentos para outras funções, retornadas como resultado e combinadas por meio de composição.
+
+Com funções puras e estruturas de dados imutáveis, o comportamento de um programa torna-se previsível, modular e fácil de testar. Além disso, a avaliação preguiçosa permite trabalhar com fluxos potencialmente infinitos de dados, computando apenas os elementos realmente necessários para produzir o resultado final.
